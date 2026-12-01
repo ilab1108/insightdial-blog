@@ -22,3 +22,4 @@
 | 2026-11-26 | Pay Per Call International: How to Run It Abroad | /blog/pay-per-call-international | pay per call international | Running pay per call outside one country? Your first problem won't be traffic. |
 | 2026-11-27 | Missed Calls: How to Reduce Them and Win Leads | /blog/reduce-missed-calls | missed calls | A missed call from a paid ad is a click you already paid for. |
 | 2026-11-30 | What Is Call Tracking? How It Works, Step by Step | /blog/what-is-call-tracking | what is call tracking | Which of your ads actually makes the phone ring? |
+| 2026-12-01 | Tracking Links and UTM Parameters Explained | /blog/tracking-links-utm-parameters | tracking links | Your campaign report says "direct" far too often. |
