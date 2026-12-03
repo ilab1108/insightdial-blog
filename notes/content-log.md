@@ -24,3 +24,4 @@
 | 2026-11-30 | What Is Call Tracking? How It Works, Step by Step | /blog/what-is-call-tracking | what is call tracking | Which of your ads actually makes the phone ring? |
 | 2026-12-01 | Tracking Links and UTM Parameters Explained | /blog/tracking-links-utm-parameters | tracking links | Your campaign report says "direct" far too often. |
 | 2026-12-02 | Call Tracking for Dental Clinics: Trace Every Booking | /blog/call-tracking-for-dental-clinics | call tracking for dental clinics | Your dental clinic's website stats don't show your best new patients. |
+| 2026-12-03 | Pay Per Call Buyer Portal: How to Set One Up | /blog/pay-per-call-buyer-portal | pay per call buyer portal | Your call buyer shouldn't have to email you for last week's calls. |
