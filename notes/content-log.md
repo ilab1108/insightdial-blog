@@ -26,3 +26,4 @@
 | 2026-12-02 | Call Tracking for Dental Clinics: Trace Every Booking | /blog/call-tracking-for-dental-clinics | call tracking for dental clinics | Your dental clinic's website stats don't show your best new patients. |
 | 2026-12-03 | Pay Per Call Buyer Portal: How to Set One Up | /blog/pay-per-call-buyer-portal | pay per call buyer portal | Your call buyer shouldn't have to email you for last week's calls. |
 | 2026-12-04 | Pay Per Call Fraud: 6 Signs and How to Stop It | /blog/pay-per-call-fraud | pay per call fraud | Not every short call is fraud. But a pattern of them from one source usually is a problem. |
+| 2026-12-07 | Track Phone Calls From Ads: 3 Practical Methods | /blog/track-phone-calls-from-ads | track phone calls from ads | Which ad made your phone ring? |
