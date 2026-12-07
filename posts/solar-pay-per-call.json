@@ -1,0 +1,23 @@
+{
+  "slug": "solar-pay-per-call",
+  "title": "Solar Pay Per Call: How to Run Campaigns",
+  "h1": "Solar pay per call: how to run campaigns",
+  "description": "Solar pay per call explained: how to generate, qualify and route solar phone leads, what buyers pay for, and how to keep calls compliant and clean.",
+  "date": "2026-12-08",
+  "minutes": 6,
+  "faq": [
+    [
+      "What is a qualifying solar call?",
+      "It is a call from a homeowner who matches the buyer's criteria, typically owning the property, having a suitable roof and utility bill, and being in a service area, who stays on the line long enough to be transferred. Buyers set the exact rules, so agree them in writing before traffic starts."
+    ],
+    [
+      "Why use pay per call for solar leads?",
+      "Solar is a high-consideration, high-value sale, and homeowners often prefer to talk it through by phone. A live call from a qualified homeowner converts better than a form fill, so buyers pay more for calls and publishers earn more per lead."
+    ],
+    [
+      "How do you stop bad solar calls?",
+      "Filter before transfer: check the caller's location and homeowner status, enforce a minimum call length, and review a sample of recordings by source each week. Pause sources with a pattern of very short or out-of-area calls."
+    ]
+  ],
+  "body": "<p><strong>Solar pay per call</strong> means selling or buying inbound phone calls from homeowners interested in solar panels, on a pay-per-qualified-call basis. Solar is a high-value, high-consideration purchase, so a homeowner who picks up the phone is a much stronger lead than a form fill. This guide covers how solar call campaigns are run, what makes a call billable, and how to keep the traffic clean and compliant.</p>\n\n<h2>Why solar works well on calls</h2>\n<p>A solar sale involves a big decision, a home visit and often financing, so buyers want to talk to a real homeowner, not chase a form. That makes solar a natural fit for <a href=\"/pay-per-call\">pay per call</a>: the call itself qualifies the lead. Because a signed solar customer is worth a lot, buyers bid high for calls that meet their rules, and publishers who can deliver qualified homeowners earn a strong payout per call.</p>\n\n<h2>What buyers pay for</h2>\n<p>Solar buyers do not pay for any call; they pay for a <strong>qualified</strong> one. Typical conditions include:</p>\n<ul>\n<li>The caller is a <strong>homeowner</strong>, not a renter.</li>\n<li>The property is in the buyer's <strong>service area</strong>.</li>\n<li>The home is suitable (roof condition, sometimes a minimum utility bill).</li>\n<li>The call lasts a <a href=\"/blog/minimum-call-duration-pay-per-call\">minimum duration</a> so it is a real conversation.</li>\n</ul>\n<p>Write these down and share them with every publisher before launch, so a billable call means the same thing to everyone and disputes stay rare.</p>\n\n<h2>Routing and qualification</h2>\n<p>The practical work is getting the right call to the right buyer fast. A <a href=\"/features#safe\">pre-transfer check</a> can confirm the caller's state and homeowner status before the call connects, so buyers only receive calls worth paying for. Set hours and daily caps per buyer, and build a <a href=\"/features#calls\">waterfall</a> so a call that one buyer cannot take falls back to the next instead of dead-ending.</p>\n\n<h2>Keeping solar traffic clean</h2>\n<p>Solar attracts aggressive marketing, so watch for the usual <a href=\"/blog/pay-per-call-fraud\">signs of bad traffic</a> by source: a high share of very short calls, repeat callers, or calls from outside the target states. Review a sample of <a href=\"/features#ai\">recordings and transcripts</a> each week, and pause or cap sources that look wrong. Keeping the traffic clean protects your payouts and your relationship with buyers.</p>\n\n<h2>Compliance comes first</h2>\n<p>Solar calling is heavily regulated, and rules on consent, recording and do-not-call lists differ by country and state and change over time. This article is not legal advice. Check your obligations with your own counsel for every market you run in, and make sure consent and recording notices are handled correctly before you scale.</p>\n\n<h2>Running solar calls in one place</h2>\n<p>Insight Dial gives solar networks source tracking with number pools, real-time bidding, pre-transfer checks, and per-publisher payouts in one platform, plus recordings and transcripts to prove quality. See <a href=\"/pay-per-call/home-services\">home-services pay per call</a> for a related setup, or <a href=\"/contact\">book a demo</a> to see a solar routing flow end to end.</p>"
+}

@@ -27,3 +27,6 @@
 | 2026-12-03 | Pay Per Call Buyer Portal: How to Set One Up | /blog/pay-per-call-buyer-portal | pay per call buyer portal | Your call buyer shouldn't have to email you for last week's calls. |
 | 2026-12-04 | Pay Per Call Fraud: 6 Signs and How to Stop It | /blog/pay-per-call-fraud | pay per call fraud | Not every short call is fraud. But a pattern of them from one source usually is a problem. |
 | 2026-12-07 | Track Phone Calls From Ads: 3 Practical Methods | /blog/track-phone-calls-from-ads | track phone calls from ads | Which ad made your phone ring? |
+| 2026-12-08 | Pay Per Call vs Pay Per Lead: Key Differences | /blog/pay-per-call-vs-pay-per-lead | pay per call vs pay per lead | Two performance models, one big difference: when the buyer pays. |
+| 2026-12-08 | How Much Does Pay Per Call Cost? | /blog/pay-per-call-cost | how much does pay per call cost | There is no single price for a call. Here is what actually sets it. |
+| 2026-12-08 | Solar Pay Per Call: How to Run Campaigns | /blog/solar-pay-per-call | solar pay per call | A homeowner who picks up the phone is worth far more than a form fill. |
