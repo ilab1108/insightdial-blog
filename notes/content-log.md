@@ -30,3 +30,4 @@
 | 2026-12-08 | Pay Per Call vs Pay Per Lead: Key Differences | /blog/pay-per-call-vs-pay-per-lead | pay per call vs pay per lead | Two performance models, one big difference: when the buyer pays. |
 | 2026-12-08 | How Much Does Pay Per Call Cost? | /blog/pay-per-call-cost | how much does pay per call cost | There is no single price for a call. Here is what actually sets it. |
 | 2026-12-08 | Solar Pay Per Call: How to Run Campaigns | /blog/solar-pay-per-call | solar pay per call | A homeowner who picks up the phone is worth far more than a form fill. |
+| 2026-12-09 | Call Tracking for Car Dealerships: Trace Every Call | /blog/call-tracking-for-car-dealerships | call tracking for car dealerships | Which of your car ads actually makes the showroom phone ring? |
