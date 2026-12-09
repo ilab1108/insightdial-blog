@@ -1,0 +1,23 @@
+{
+  "slug": "dynamic-number-insertion",
+  "title": "What Is Dynamic Number Insertion (DNI)?",
+  "h1": "What is dynamic number insertion (DNI)?",
+  "description": "Dynamic number insertion swaps the phone number on your site per visitor source, so every call is tracked to the exact ad, keyword or campaign.",
+  "date": "2026-12-10",
+  "minutes": 6,
+  "faq": [
+    [
+      "What is dynamic number insertion in simple terms?",
+      "It is a script that shows a different phone number to each visitor based on where they came from, so every call can be traced to the exact ad, keyword or campaign."
+    ],
+    [
+      "Does dynamic number insertion hurt my local SEO?",
+      "No, as long as your main business number stays consistent in your listings and Google Business Profile. DNI is used on marketing pages for tracking, not on your core citations."
+    ],
+    [
+      "How many tracking numbers do I need?",
+      "Enough to cover your peak concurrent visitors so sessions do not share a number. The right pool size depends on your traffic; a call-tracking platform sizes and rotates the pool for you."
+    ]
+  ],
+  "body": "<p><strong>Dynamic number insertion (DNI)</strong> is the technique that makes keyword-level call tracking possible. Instead of showing one fixed phone number to every visitor, your website shows a different tracking number depending on where the visitor came from. When they call, you know the exact source &mdash; down to the ad or keyword &mdash; because the number they dialled is tied to it.</p><h2>How dynamic number insertion works</h2><p>A small script on your site swaps the displayed phone number as the page loads. It reads signals about the visit &mdash; the referring source, the campaign, UTM parameters, sometimes the keyword &mdash; and shows a tracking number from a pool that is mapped to that source. The visitor sees a normal, callable number; behind the scenes, that number is a key that links the call back to the session.</p><ul><li><strong>Number pool:</strong> a set of tracking numbers rotated among visitors so concurrent sessions each get a distinct number.</li><li><strong>Source mapping:</strong> rules that decide which number or campaign a visitor is assigned based on how they arrived.</li><li><strong>Call record:</strong> when the number is dialled, the call is logged with the source, recording, duration and outcome.</li></ul><h2>Why it matters</h2><p>Without DNI, every call looks the same &mdash; you cannot tell the caller who found you through a paid ad from the one who came from an old directory listing. With DNI, calls become as measurable as clicks. You can see which keywords and campaigns actually make the phone ring, shift budget to what converts, and stop paying for sources that look busy but never produce calls. This is the phone-side equivalent of UTM tracking for forms; for the web-form half of the picture, see <a href=\"/blog/call-tracking-vs-form-tracking\">call tracking vs form tracking</a>.</p><h2>What to watch for when setting it up</h2><ol><li><strong>Pool size:</strong> you need enough numbers to cover your concurrent visitors; too few and sessions share a number, which blurs attribution.</li><li><strong>Consistency:</strong> keep the same number visible for a visitor's whole session so a call placed minutes later still maps correctly.</li><li><strong>Keep listings consistent:</strong> use DNI on marketing pages, and keep your main business number steady in local listings and your Google Business Profile.</li><li><strong>Routing:</strong> DNI tells you the source; routing decides who answers. Plan both.</li></ol><h2>Dynamic number insertion in Insight Dial</h2><p>Insight Dial gives every ad, campaign or source its own tracking number and swaps numbers dynamically on your site, then records and transcribes the calls so each one sits next to the clicks and form leads it came from. See the <a href=\"/features\">full feature set</a>, or try the free <a href=\"/pay-per-call-calculator\">pay-per-call calculator</a> to model what tracked calls are worth per campaign. New to the basics? Start with <a href=\"/blog/what-is-call-tracking\">what is call tracking</a>.</p>"
+}

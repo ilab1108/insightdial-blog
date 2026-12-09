@@ -1,0 +1,23 @@
+{
+  "slug": "call-tracking-vs-form-tracking",
+  "title": "Call Tracking vs Form Tracking: What Each Misses",
+  "h1": "Call tracking vs form tracking: what each one misses",
+  "description": "Form tracking captures web leads; call tracking captures phone leads. See what each method misses and how to measure both in one place.",
+  "date": "2026-12-10",
+  "minutes": 6,
+  "faq": [
+    [
+      "Do I need call tracking if I already have form tracking?",
+      "If any of your leads arrive by phone, yes. Form tracking records web submissions but not calls, so phone-heavy campaigns are undercounted without call tracking."
+    ],
+    [
+      "Can I see calls and form leads in one report?",
+      "Yes. Insight Dial shows calls alongside clicks and form leads tied to the same source, so you can compare cost per lead across channels in one place."
+    ],
+    [
+      "Does call tracking replace my analytics?",
+      "No, it complements it. Analytics covers on-site behaviour and form conversions; call tracking adds the phone channel and attributes each call to its source."
+    ]
+  ],
+  "body": "<p>If you measure marketing by form fills alone, you are only seeing half of your leads. Plenty of buyers skip the form and simply call &mdash; especially in high-intent, high-ticket categories like home services, insurance, legal and finance. <strong>Form tracking</strong> and <strong>call tracking</strong> solve two halves of the same problem: knowing which marketing actually produced a lead. Here is what each one does, what it misses, and why you usually need both.</p><h2>What form tracking does</h2><p>Form tracking records when someone submits a form on your site and ties it back to how they arrived &mdash; the source, medium, campaign and often the keyword, usually through UTM parameters and your analytics tool. It is good at attributing web conversions, works with most analytics platforms, and gives you a clean digital trail from click to submission.</p><p>What form tracking misses is everything that happens on the phone. If a visitor reads your page and calls the number instead of filling in the form, standard analytics sees a session with no conversion. The call &mdash; and the revenue behind it &mdash; is invisible.</p><h2>What call tracking does</h2><p>Call tracking assigns phone numbers to your marketing and records which source each call came from. With <a href=\"/blog/dynamic-number-insertion\">dynamic number insertion</a>, the number shown on your website changes per visitor so a call can be traced to the exact ad, keyword or campaign that drove it. You get the caller's source, the recording, the duration and the outcome &mdash; the same depth of attribution you expect from form tracking, but for the phone channel.</p><p>What call tracking misses on its own is the web-form side: chat, downloads and form submissions that never become a call. That is why the two belong together.</p><h2>What each one misses, side by side</h2><ul><li><strong>Form tracking alone</strong> misses phone conversions, misses offline follow-up, and undercounts channels that drive calls such as local search, directories, print and radio.</li><li><strong>Call tracking alone</strong> misses form fills, live chat and other non-call web conversions.</li><li><strong>Both together</strong> give one view of calls, clicks and form leads, so each campaign is credited for every lead it produced &mdash; not just the ones that filled in a box.</li></ul><h2>How to measure both in one place</h2><p>The goal is a single record where a call sits next to the clicks and form leads from the same visit. That way you can compare cost per lead fairly across channels and stop over-funding the ones that only look good because they happen to drive forms. Insight Dial brings <a href=\"/features\">calls, clicks and form leads together</a> so attribution is complete, and for teams that run performance campaigns the same record drives routing and payouts.</p><p>If you want to sanity-check the numbers, the free <a href=\"/pay-per-call-calculator\">pay-per-call calculator</a> models payout, call volume and conversion rate so you can see margin per campaign before you scale. For a deeper look at attributing calls to ads, see <a href=\"/blog/track-phone-calls-from-ads\">how to track phone calls from ads</a>.</p>"
+}

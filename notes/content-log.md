@@ -31,3 +31,5 @@
 | 2026-12-08 | How Much Does Pay Per Call Cost? | /blog/pay-per-call-cost | how much does pay per call cost | There is no single price for a call. Here is what actually sets it. |
 | 2026-12-08 | Solar Pay Per Call: How to Run Campaigns | /blog/solar-pay-per-call | solar pay per call | A homeowner who picks up the phone is worth far more than a form fill. |
 | 2026-12-09 | Call Tracking for Car Dealerships: Trace Every Call | /blog/call-tracking-for-car-dealerships | call tracking for car dealerships | Which of your car ads actually makes the showroom phone ring? |
+| 2026-12-10 | Call Tracking vs Form Tracking: What Each Misses | /blog/call-tracking-vs-form-tracking | call tracking vs form tracking | If you measure marketing by form fills alone, you're seeing half your leads. |
+| 2026-12-10 | What Is Dynamic Number Insertion (DNI)? | /blog/dynamic-number-insertion | dynamic number insertion | One fixed number tells you nothing. A number that changes per visitor tells you everything. |
