@@ -1,0 +1,23 @@
+{
+  "slug": "pay-per-call-call-routing",
+  "title": "Call Routing for Pay Per Call: A Practical Guide",
+  "h1": "Call routing for pay-per-call: a practical guide",
+  "description": "How pay-per-call routing works: send each call to the right buyer by hours, caps, location and priority, with overflow and duplicate rules.",
+  "date": "2026-12-10",
+  "minutes": 6,
+  "faq": [
+    [
+      "What is call routing in pay per call?",
+      "It is the set of rules that decide where each live call rings, based on factors like the buyer's open hours, daily caps, caller location and priority."
+    ],
+    [
+      "What happens when a buyer hits their cap?",
+      "The call overflows to the next buyer in line. Good routing fills caps in priority order so no call is wasted and no buyer is overloaded."
+    ],
+    [
+      "How does routing handle repeat callers?",
+      "Duplicate and repeat-caller rules can block or re-route a caller who already connected inside a set window, so the same call is not billed twice."
+    ]
+  ],
+  "body": "<p>In pay-per-call, routing is where the money is made or lost. A call that reaches the right buyer, in their open hours, before they hit their cap, is worth a payout. The same call sent to a closed or full buyer is wasted. Here is how pay-per-call <a href=\"/blog/what-is-call-tracking\">call routing</a> works and how to set it up so every call lands well.</p><h2>The core routing rules</h2><ul><li><strong>Open hours:</strong> only send calls to a buyer while they can answer. After hours, route to an overflow buyer or a voicemail capture.</li><li><strong>Caps:</strong> daily or monthly limits per buyer, so you never deliver more than they will pay for.</li><li><strong>Location:</strong> geo routing sends a caller to the nearest or correct regional buyer, which matters for local services.</li><li><strong>Priority (waterfall):</strong> offer the call to your highest-value buyer first, then the next, until one accepts.</li><li><strong>Round-robin:</strong> spread calls evenly across buyers of equal priority.</li></ul><h2>Overflow and quality protection</h2><p>Good routing assumes buyers will fill up or go offline. Overflow rules keep a backup destination ready so a live caller is never dropped. On the quality side, duplicate and repeat-caller rules stop the same person counting twice inside a window, and block lists keep known bad numbers out. For the mechanics of what counts, see <a href=\"/blog/minimum-call-duration-pay-per-call\">minimum call duration</a> and <a href=\"/blog/duplicate-calls-pay-per-call\">duplicate calls</a>.</p><h2>Routing and real-time bidding</h2><p>For networks, routing and pricing happen together. Instead of a fixed order, a <a href=\"/blog/what-is-a-ring-tree\">ring tree</a> offers the call to multiple buyers and <a href=\"/blog/how-real-time-call-bidding-works\">real-time bidding</a> sends it to whoever values it most at that moment. The routing layer still enforces hours, caps and location before a buyer is even offered the call.</p><h2>Setting it up</h2><ol><li>Map each buyer's hours, caps and coverage area first &mdash; routing is only as good as that data.</li><li>Decide priority: who gets first refusal, and who is overflow.</li><li>Set duplicate windows and minimum duration so billing is clean.</li><li>Review call records weekly and adjust caps where calls are overflowing or buyers are starved.</li></ol><p>Insight Dial routes calls by hours, caps and caller location with duplicate blocking built in, and drives bidding and payouts from the same record. See the <a href=\"/features\">feature set</a> or model payouts with the free <a href=\"/pay-per-call-calculator\">pay-per-call calculator</a>.</p>"
+}

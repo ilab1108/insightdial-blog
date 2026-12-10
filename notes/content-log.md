@@ -33,3 +33,6 @@
 | 2026-12-09 | Call Tracking for Car Dealerships: Trace Every Call | /blog/call-tracking-for-car-dealerships | call tracking for car dealerships | Which of your car ads actually makes the showroom phone ring? |
 | 2026-12-10 | Call Tracking vs Form Tracking: What Each Misses | /blog/call-tracking-vs-form-tracking | call tracking vs form tracking | If you measure marketing by form fills alone, you're seeing half your leads. |
 | 2026-12-10 | What Is Dynamic Number Insertion (DNI)? | /blog/dynamic-number-insertion | dynamic number insertion | One fixed number tells you nothing. A number that changes per visitor tells you everything. |
+| 2026-12-10 | Pay-Per-Call Glossary: Key Terms Explained | /blog/pay-per-call-glossary | pay per call glossary | The pay-per-call vocabulary, in plain English. Bookmark it. |
+| 2026-12-10 | Call Routing for Pay Per Call: A Practical Guide | /blog/pay-per-call-call-routing | pay per call call routing | In pay-per-call, routing is where the money is made or lost. |
+| 2026-12-10 | Local vs Toll-Free Numbers: Which to Use | /blog/local-vs-toll-free-numbers | local vs toll free numbers | Local looks like a neighbour. Toll-free looks nationwide. Which should ring? |
