@@ -37,3 +37,6 @@
 | 2026-12-10 | Call Routing for Pay Per Call: A Practical Guide | /blog/pay-per-call-call-routing | pay per call call routing | In pay-per-call, routing is where the money is made or lost. |
 | 2026-12-10 | Local vs Toll-Free Numbers: Which to Use | /blog/local-vs-toll-free-numbers | local vs toll free numbers | Local looks like a neighbour. Toll-free looks nationwide. Which should ring? |
 | 2026-12-11 | Pre-Transfer Check in Pay Per Call Explained | /blog/pre-transfer-check-pay-per-call | pre-transfer check pay per call | The best time to say no to a call is before you connect it. |
+| 2026-12-12 | Call Tracking for Google Ads: A Practical Guide | /blog/call-tracking-for-google-ads | call tracking for google ads | Google Ads shows you clicks. It hides which of them actually called. |
+| 2026-12-12 | Call Tracking for Small Business: Where to Start | /blog/call-tracking-for-small-business | call tracking for small business | You know how many calls you get. Do you know which ad sent them? |
+| 2026-12-12 | How to Get a Call Tracking Number | /blog/how-to-get-a-call-tracking-number | how to get a call tracking number | A number that tells you which ad made the phone ring. Here's how to get one. |
