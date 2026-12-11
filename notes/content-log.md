@@ -36,3 +36,4 @@
 | 2026-12-10 | Pay-Per-Call Glossary: Key Terms Explained | /blog/pay-per-call-glossary | pay per call glossary | The pay-per-call vocabulary, in plain English. Bookmark it. |
 | 2026-12-10 | Call Routing for Pay Per Call: A Practical Guide | /blog/pay-per-call-call-routing | pay per call call routing | In pay-per-call, routing is where the money is made or lost. |
 | 2026-12-10 | Local vs Toll-Free Numbers: Which to Use | /blog/local-vs-toll-free-numbers | local vs toll free numbers | Local looks like a neighbour. Toll-free looks nationwide. Which should ring? |
+| 2026-12-11 | Pre-Transfer Check in Pay Per Call Explained | /blog/pre-transfer-check-pay-per-call | pre-transfer check pay per call | The best time to say no to a call is before you connect it. |
