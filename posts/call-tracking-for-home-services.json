@@ -1,0 +1,23 @@
+{
+  "slug": "call-tracking-for-home-services",
+  "title": "Call Tracking for Home Services Businesses",
+  "h1": "Call tracking for home services: see which ads make the phone ring",
+  "description": "Call tracking for home services ties every booked-job call back to its source, so HVAC, plumbing and roofing firms spend on the ads that actually ring.",
+  "date": "2026-12-15",
+  "minutes": 5,
+  "faq": [
+    [
+      "Why is call tracking important for home services?",
+      "Home-services customers almost always call to book, often urgently. Firms spend across Local Services Ads, Google, directories like Angi, and trucks and yard signs. Call tracking shows which of those actually produced booked-job calls, so you stop paying for channels that only look busy."
+    ],
+    [
+      "How many tracking numbers does a contractor need?",
+      "Usually one per channel you want to measure: Local Services Ads, search ads, each major directory, and one for print or vehicle signage. Dynamic number insertion lets a small pool cover your website so each web call ties back to the campaign that drove the visit."
+    ],
+    [
+      "Can call tracking help with after-hours and missed calls?",
+      "Yes. You can route calls by hour so after-hours or overflow calls reach a mobile or an answering service instead of voicemail. Because a missed call from a paid ad is money already spent, catching more of them is often the fastest win."
+    ]
+  ],
+  "body": "<p>Home-services work runs on the phone. A blocked drain, a dead furnace or a leaking roof sends people straight to a call, usually to the first business that looks trustworthy and picks up. That makes every booked-job <strong>phone call</strong> your real result &mdash; and the one your marketing reports usually miss. <strong>Call tracking for home services</strong> ties each call back to the ad, listing or sign that produced it, so HVAC, plumbing, roofing and electrical firms can spend on what actually rings the phone.</p>\n\n<h2>Where the marketing picture breaks down</h2>\n<p>A contractor might run Local Services Ads, Google Ads, a profile on a directory or two, plus trucks, yard signs and a Facebook page. Each reports clicks or leads in isolation, none of them counts the call that became a booked job, and the customer who called the number on your van shows up nowhere at all. So you end up judging channels by clicks while your vans and your best directory quietly drive the real work. Call tracking puts every call in one place with its source attached. New to the idea? Start with <a href=\"/blog/what-is-call-tracking\">what call tracking is</a>.</p>\n\n<h2>Setting it up for a home-services firm</h2>\n<p>Give each channel its own tracking number that forwards to your dispatch line, and add <a href=\"/blog/dynamic-number-insertion\">dynamic number insertion</a> to your website so web calls tie back to the campaign that sent the visitor.</p>\n<ul>\n<li>A number for Local Services Ads, one for search ads, one per directory, and one for vehicle wraps, yard signs or print</li>\n<li>Website calls matched to the exact ad and keyword with DNI</li>\n<li>Routing by hour so after-hours and overflow calls reach a mobile or answering service, not voicemail</li>\n<li>Recordings and short transcripts to check how the office handles booking calls</li>\n</ul>\n\n<h2>What the data changes</h2>\n<p>With calls carrying their source, the waste shows up quickly. You see which channels bring real jobs versus price-shoppers and wrong numbers, which campaigns run when nobody answers, and how many paid-ad callers are slipping to voicemail. Catching <a href=\"/blog/reduce-missed-calls\">missed calls</a> alone often pays for the whole setup, because every missed call from a paid ad is money you already spent on the click.</p>\n\n<h2>How Insight Dial does it</h2>\n<p>Insight Dial gives every source its own tracking number with dynamic number insertion, routes calls by hour and caller location, blocks repeat and spam numbers, and records and transcribes calls with short summaries where you turn it on. Everything sits in one dashboard, and signed <a href=\"/features#hooks\">webhooks and an API</a> push calls into your scheduling tool or CRM as they happen. Pricing is pay as you go: a per-minute call rate plus a monthly price per tracking number. See the <a href=\"/product\">product overview</a> or <a href=\"/pricing\">pricing</a>, and try the <a href=\"/pay-per-call-calculator\">free calculator</a> to sketch the numbers.</p>\n<p>Want your channels wired up? <a href=\"/publisher/register\">Create an account</a> to start, or <a href=\"https://calendly.com/hello-insightdial/demo\">book a 30-minute demo</a> and we will set up your numbers and routing together.</p>"
+}

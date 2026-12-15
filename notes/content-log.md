@@ -40,3 +40,5 @@
 | 2026-12-12 | Call Tracking for Google Ads: A Practical Guide | /blog/call-tracking-for-google-ads | call tracking for google ads | Google Ads shows you clicks. It hides which of them actually called. |
 | 2026-12-12 | Call Tracking for Small Business: Where to Start | /blog/call-tracking-for-small-business | call tracking for small business | You know how many calls you get. Do you know which ad sent them? |
 | 2026-12-12 | How to Get a Call Tracking Number | /blog/how-to-get-a-call-tracking-number | how to get a call tracking number | A number that tells you which ad made the phone ring. Here's how to get one. |
+| 2026-12-15 | Call Tracking for Law Firms: Trace Every Case Call | /blog/call-tracking-for-law-firms | call tracking for law firms | People research online, then call. Which marketing actually signs the case? |
+| 2026-12-15 | Call Tracking for Home Services Businesses | /blog/call-tracking-for-home-services | call tracking for home services | The customer who called the number on your van shows up in no report. |
