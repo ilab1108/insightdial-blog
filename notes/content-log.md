@@ -42,3 +42,4 @@
 | 2026-12-12 | How to Get a Call Tracking Number | /blog/how-to-get-a-call-tracking-number | how to get a call tracking number | A number that tells you which ad made the phone ring. Here's how to get one. |
 | 2026-12-15 | Call Tracking for Law Firms: Trace Every Case Call | /blog/call-tracking-for-law-firms | call tracking for law firms | People research online, then call. Which marketing actually signs the case? |
 | 2026-12-15 | Call Tracking for Home Services Businesses | /blog/call-tracking-for-home-services | call tracking for home services | The customer who called the number on your van shows up in no report. |
+| 2026-12-17 | Sell Calls With Real-Time Bidding: 7 Steps | /blog/sell-calls-real-time-bidding | sell calls real time bidding | Your best call and your worst call shouldn't sell for the same price. |
