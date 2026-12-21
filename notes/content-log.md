@@ -1,5 +1,7 @@
 # Insight Dial content log
 
+> **Owner instruction (2026-12-21):** Do not focus only on call tracking. Rotate in articles about WEB TRACKING (tracking links, click tracking, traffic source capture, form lead tracking), UTM parameters, and pings (RTB pings / buyer pings / postback-style notifications) alongside call tracking and pay-per-call topics. Aim for roughly one in three articles on these themes, and always link /call-tracking-software plus the relevant /features anchor.
+
 | Date | Blog title | Slug | Main phrase | LinkedIn hook |
 | --- | --- | --- | --- | --- |
 | 2026-11-02 | What Is Pay Per Call? A Plain-English Guide | /blog/what-is-pay-per-call | | Every pay-per-call call has three people on it. Most disputes happen because they don't see the same record. |
