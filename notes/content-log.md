@@ -43,3 +43,4 @@
 | 2026-12-15 | Call Tracking for Law Firms: Trace Every Case Call | /blog/call-tracking-for-law-firms | call tracking for law firms | People research online, then call. Which marketing actually signs the case? |
 | 2026-12-15 | Call Tracking for Home Services Businesses | /blog/call-tracking-for-home-services | call tracking for home services | The customer who called the number on your van shows up in no report. |
 | 2026-12-17 | Sell Calls With Real-Time Bidding: 7 Steps | /blog/sell-calls-real-time-bidding | sell calls real time bidding | Your best call and your worst call shouldn't sell for the same price. |
+| 2026-12-21 | Call Tracking Metrics That Matter: 6 to Track | /blog/call-tracking-metrics | call tracking metrics | Which ad made your phone ring? Most reports can't say. |
