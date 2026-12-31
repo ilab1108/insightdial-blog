@@ -49,3 +49,4 @@
 | 2026-12-24 | Pay Per Call Ping: How Buyer Pings Work | /blog/pay-per-call-ping | pay per call ping | Your best call and your worst call shouldn't sell for the same price. |
 | 2026-12-27 | Call Tracking Statistics and the 10-15x Myth | /blog/call-tracking-statistics | call tracking statistics | Everyone cites "calls convert 10-15x better." It is not actually in the research. |
 | 2026-12-28 | Call Recording Software: What to Look For | /blog/call-recording-software | call recording software | Which of your calls would you replay if you had the time? |
+| 2026-12-31 | Pay Per Call Quality: Grade and Pause Sources | /blog/pay-per-call-quality | pay per call quality | A pay-per-call campaign average can look fine while one source quietly sends junk. |
